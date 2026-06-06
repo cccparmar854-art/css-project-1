@@ -1,0 +1,570 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.main-container{
+    width: 95%;
+    height: 60px;
+    margin: 0px auto;
+    
+}
+header .logo{
+    width: 50%;  
+    float: left;
+    margin: 10px 0px;
+    padding: 16px;
+}
+header .option{
+    width: 50%;
+    float:left ;
+    margin: 10px 0px;
+   
+}
+header .option ul{
+    list-style-type: none;
+    
+}
+header .option nav ul li {
+    float: right;
+    padding: 16px;
+    text-transform: uppercase;
+}
+.clear{
+    clear:both;
+}
+main section .hero{
+    background-image: url(/images/mac.jpg);
+  
+    height:95vh;
+    
+}
+main .hero .contain h1{
+    color: white;
+    font-weight: 350;
+    font-size: 64px;
+    padding-top: 150px;
+    padding-left: 50px;
+   
+}
+main .hero .contain p {
+    color: white;
+    padding: 50px;
+    font-size: 18px;
+
+}
+main .hero .contain button{
+    padding: 20px;
+    margin-left: 50px;
+    opacity: 0.6;
+   font-size: 18px;
+}
+.about{
+    height: 300px;
+    background-color: white;
+}
+main section .second-container .about h2{
+    text-align: center;
+    padding-top: 150px;
+    font-weight: 400;
+
+}
+main section .second-container .about p{
+    text-align: center;
+    padding-top: 40px;
+}
+.parts{
+    height: 400px;
+    width: 100%;
+    float: left;
+}
+.part-1{
+    width: 25%;
+    height: 300px;
+    float: right;
+
+}
+.part-2{
+    width: 25%;
+    height: 300px;
+    float: right;
+}
+.part-3{
+    width: 25%;
+    height: 300px;
+    float: right;
+}
+.part-4{
+   width: 25%;
+    height: 300px;
+    float: right;
+}
+.clear{
+    clear: both;
+}
+main section .second-container .parts .part-4 font{
+
+    font-size: 20px;
+    padding: 20px 125px;
+    
+}
+main section .second-container .parts .part-4 p{
+    text-align: center;
+    padding-top: 50px;
+
+}
+
+main section .second-container .parts .part-4 i{
+    font-size: 50px;
+    padding: 10px 150px;
+}
+main section .second-container .parts .part-3 i{
+    font-size: 50px;
+    padding: 10px 150px;
+}
+main section .second-container .parts .part-3 p{
+    text-align: center;
+    padding-top: 50px;
+
+}
+main section .second-container .parts .part-3 font{
+
+    font-size: 20px;
+    padding: 20px 140px;
+}  
+main section .second-container .parts .part-2 i{
+    font-size: 50px;
+    padding: 10px 150px;
+}
+main section .second-container .parts .part-2 font{
+
+    font-size: 20px;
+    padding: 20px 140px;
+} 
+main section .second-container .parts .part-2 p{
+    text-align: center;
+    padding-top: 50px;
+
+} 
+main section .second-container .parts .part-1 i{
+    font-size: 50px;
+    padding: 10px 150px;
+}
+main section .second-container .parts .part-1 font{
+
+    font-size: 20px;
+    padding: 20px 140px;
+} 
+main section .second-container .parts .part-1 p{
+    text-align: center;
+    padding-top: 50px;
+
+} 
+.third-container{
+    background-color: #f1f1f1;
+    height: 700px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+   
+}
+section .third-container .works{
+    height: 400px;
+    width: 100%;
+    display: flex;
+    
+
+}
+
+.work1{
+    width: 50%;
+    height: 400px;
+    
+   
+    
+}
+.work2{
+    width: 50%;
+    height: 400px;
+}
+section .third-container .works .work1 h2{
+    padding: 100px 20px 20px 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+section .third-container .works .work1 p{
+    padding: 10px 20px 50px 20px;
+
+}
+section .third-container .works .work1 a {
+    margin: 10px 20px 50px 20px;
+}
+section .third-container .works .work1 a button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+
+}
+.team{
+    background-color: white;
+    width: 100%;
+    height: 1000px;
+}
+.team .intro{
+    width: 100%;
+    height: 300px;
+    text-align: center;
+   
+}
+.team .intro h2{
+    padding: 100px 100px 20px 100px;
+    font-family:Helvetica, sans-serif;
+}
+.team .intro p{
+    font-family: 'Times New Roman', Times, serif;
+}
+.team .team-info{
+    /* background-color: aqua; */
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.team .team-info .mem-1{
+    /* background-color: chartreuse; */
+    width: 22.5%;
+    height: 500px;
+   
+}
+.team .team-info .mem-2{
+    /* background-color: chartreuse; */
+    width: 22.5%;
+    height: 500px;
+}
+.team .team-info .mem-3{
+    /* background-color: chartreuse; */
+    width: 22.5%;
+    height: 500px;
+}
+.team .team-info .mem-4{
+    /* background-color: chartreuse; */
+    width: 22.5%;
+    height: 500px;
+}
+.team .team-info .mem-1 .photo-1{
+    height: 250px;
+    width: 100%;
+    background-image: url(/images/photo1.jpg);
+    background-size: cover;
+    color: black;
+}
+.team .team-info .mem-1 .mem-1info{
+    width: 100%;
+    height: 250px;
+   
+}
+.team .team-info .mem-1 .mem-1info h2{
+    font-weight: 350;
+    padding: 20px 10px;
+
+}
+.team .team-info .mem-1 .mem-1info p{
+    padding: 15px 10px;
+}
+.team .team-info .mem-1 .mem-1info button{
+    width: 90%;
+    margin: 0px auto;
+    height: 30px;
+    background-color: antiquewhite;
+}
+.team .team-info .mem-2 .photo-2{
+    height: 250px;
+    width: 100%;
+    background-image: url(/images/team1.jpg);
+    background-size: cover;
+   
+}
+.team .team-info .mem-2 .mem-2info{
+    width: 100%;
+    height: 250px;
+   
+}
+.team .team-info .mem-2 .mem-2info h2{
+    font-weight: 350;
+    padding: 20px 10px;
+
+}
+.team .team-info .mem-2 .mem-2info p{
+    padding: 15px 10px;
+}
+.team .team-info .mem-2 .mem-2info button{
+    width: 90%;
+    margin: 0px auto;
+    height: 30px;
+    background-color: antiquewhite;
+}
+.team .team-info .mem-3 .photo-3{
+    height: 250px;
+    width: 100%;
+    background-image: url(/images/photo3.jpg);
+    background-size: cover;
+   
+}
+.team .team-info .mem-3 .mem-3info{
+    width: 100%;
+    height: 250px;
+   
+}
+.team .team-info .mem-3 .mem-3info h2{
+    font-weight: 350;
+    padding: 20px 10px;
+
+}
+.team .team-info .mem-3 .mem-3info p{
+    padding: 15px 10px;
+}
+.team .team-info .mem-3 .mem-3info button{
+    width: 90%;
+    margin: 0px auto;
+    height: 30px;
+    background-color: antiquewhite;
+}
+.team .team-info .mem-4 .photo-4{
+    height: 250px;
+    width: 100%;
+    background-image: url(/images/photo4.jpg);
+    background-size: cover;
+   
+}
+.team .team-info .mem-4 .mem-4{
+    width: 100%;
+    height: 250px;
+   
+}
+.team .team-info .mem-4 .mem-4info h2{
+    font-weight: 350;
+    padding: 20px 10px;
+
+}
+.team .team-info .mem-4 .mem-4info p{
+    padding: 15px 10px;
+}
+.team .team-info .mem-4 .mem-4info button{
+    width: 90%;
+    margin: 0px auto;
+    height: 30px;
+    background-color: antiquewhite;
+}
+section .score{
+    width: 100%;
+    height: 200px;
+    background-color: gray;
+    display: flex;
+    justify-content: space-evenly;
+}
+section .score .score-1{
+    height: 200px;
+    width: 22%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+section .score .score-2{
+    height: 200px;
+    width: 22%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+section .score .score-3{
+    height: 200px;
+    width: 22%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+section .score .score-4{
+    height: 200px;
+    width: 22%;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+section .score{
+    font-size: 25px;
+}
+section .our-info{
+    width: 100%;
+    height: 1000px;
+    
+}
+section .our-info .our-work{
+    height: 300px;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+    
+}
+section .our-info .our-work h2{
+    font-weight: 300;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   padding-top: 100px;
+}
+section .our-info .our-work p{
+    padding-top: 50px;
+    font-size: 20px;
+}
+section .our-info .work-photo{
+    width: 100%;
+    height: 700px;
+    /* background-color: cadetblue; */
+
+
+}
+section .our-info .work-photo{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+section .our-info .work-photo .work-img{
+    width: 22%;
+    height: 250px;
+    /* background-color: rgb(39, 233, 233); */
+}
+section .our-info .work-photo .img-1{
+    background-image: url(/images/work-img-1.jpg);
+    background-size: cover;
+}
+section .our-info .work-photo .img-2{
+    background-image: url(/images/work-img-2.jpg);
+    background-size: cover;
+}
+section .our-info .work-photo .img-3{
+    background-image: url(/images/work\ img\ 3.jpg);
+    background-size: cover;
+}
+section .our-info .work-photo .img-4{
+    background-image: url(/images/work\ img\ 4.jpg);
+    background-size: cover;
+}
+section .our-info .work-photo .img-5{
+    background-image: url(/images/work\ img\ 5.jpg);
+    background-size: cover;
+}
+section .our-info .work-photo .img-6{
+    background-image: url(/images/work\ img\ 6.jpg);
+    background-size: cover;
+}
+section .our-info .work-photo .img-7{
+    background-image: url(/images/work\ img\ 7.jpg);
+    background-size: cover;
+}
+section .our-info .work-photo .img-8{
+    background-image: url(/images/work\ img\ 8.jpg);
+    background-size: cover;
+}
+section .skill{
+    width: 100%;
+    height: 400px;
+    background-color:antiquewhite;
+    display: flex;
+   
+
+}
+section .skill .skill-info{
+    width: 50%;
+    height: 400px;
+    /* background-color:blanchedalmond; */
+   
+}
+section .skill .skill-chart{
+    width: 50%;
+    height: 400px;
+    
+    
+}
+section .skill .skill-info h2{
+    padding-top: 80px;
+    padding-left: 20px;
+    padding-bottom: 15px;
+    font-weight: 300;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+section .skill .skill-info p{
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 15px
+}
+section .skill .skill-chart .first-chart{
+ width: 90%;
+ height: 25px;
+ 
+ display: flex;
+}
+section .skill .skill-chart .first-chart .pr90{
+    height: 25px;
+    width: 90%;
+    background-color: #616161;
+    text-align: center;
+}
+section .skill .skill-chart .first-chart .pr10{
+    height: 25px;
+    width: 10%;
+    background-color: gray;
+    text-align: center;
+}
+section .skill .skill-chart .second-chart{
+ width: 90%;
+ height: 25px;
+
+ display: flex;
+}
+section .skill .skill-chart .second-chart .pr85{
+    height: 25px;
+    width: 85%;
+    background-color: #616161;
+    text-align: center;
+}
+section .skill .skill-chart .second-chart .pr15{
+    height: 25px;
+    width: 15%;
+    background-color: gray;
+    text-align: center;
+}
+
+section .skill .skill-chart .third-chart{
+ width: 90%;
+ height: 25px;
+ 
+ display: flex;
+}
+section .skill .skill-chart .third-chart .pr75{
+    height: 25px;
+    width: 75%;
+    background-color: #616161;
+    text-align: center;
+}
+section .skill .skill-chart .third-chart .pr25{
+    height: 25px;
+    width: 25%;
+    background-color: gray;
+    text-align: center;
+}
+section .skill .skill-chart h3{
+    padding-top: 50px;
+}
+section .skill .skill-chart .first-chart{
+    padding-top: 20px;
+}
